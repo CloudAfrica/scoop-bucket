@@ -1,21 +1,21 @@
 {
-    "version": "0.13.2",
+    "version": "0.14.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CloudAfrica/cloudafrica-cli/releases/download/v0.13.2/cloudafrica-cli_0.13.2_windows_amd64.zip",
+            "url": "https://github.com/CloudAfrica/cloudafrica-cli/releases/download/v0.14.0/cloudafrica-cli_0.14.0_windows_amd64.zip",
             "bin": [
-                "ca.exe",
-                "cloudafrica.exe"
+                "cloudafrica.exe",
+                "ca.exe"
             ],
-            "hash": "2ddb69c94ff19b6b6e58a44847996e7a11596eb2bde1dbb8fd36046c04a0a39b"
+            "hash": "310d11b5c8597a9a1c7c207ef9b321851a97fe8db69331d1305efb82f108bd7b"
         },
         "arm64": {
-            "url": "https://github.com/CloudAfrica/cloudafrica-cli/releases/download/v0.13.2/cloudafrica-cli_0.13.2_windows_arm64.zip",
+            "url": "https://github.com/CloudAfrica/cloudafrica-cli/releases/download/v0.14.0/cloudafrica-cli_0.14.0_windows_arm64.zip",
             "bin": [
                 "ca.exe",
                 "cloudafrica.exe"
             ],
-            "hash": "07348a62ff6ca9efbd4de8a1a7a9de912e87598b9070bf4983fa000e4eb735ed"
+            "hash": "45f243fba484a40d4ff244cd9a5c188ad6c235a60aa34bae68eabdf4c7f8e629"
         }
     },
     "homepage": "https://github.com/CloudAfrica/cloudafrica-cli",
